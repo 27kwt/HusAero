@@ -1,0 +1,34 @@
+{
+  "release": "RGB4-20261114",
+  "default": "HusAero-8n",
+  "classes": [
+    "drone",
+    "bird",
+    "airplane",
+    "helicopter"
+  ],
+  "models": {
+    "HusAero-8n": {
+      "architecture": "YOLOv8n",
+      "epochs_completed": 100,
+      "weights": {
+        "pt": {
+          "path": "models/rgb4/HusAero-8n_RGB4_best.pt",
+          "sha256": "e1ee5060af97e0e9c23e0a74779c1c4ad3dc6c9ae3ac533fb68ab3ab3de0337c",
+          "bytes": 6244985
+        }
+      }
+    },
+    "HusAero-11n": {
+      "architecture": "YOLO11n",
+      "epochs_completed": 100,
+      "weights": {
+        "pt": {
+          "path": "models/rgb4/HusAero-11n_RGB4_best.pt",
+          "sha256": "4d045e76e6db03d9e7fe3c57ccdace8c998339eaed9c3550463a54f6fc8a7896",
+          "bytes": 5462796
+        }
+      }
+    }
+  }
+}

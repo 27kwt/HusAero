@@ -1,0 +1,1 @@
+Both models use the four classes in [data.yaml](../../dataset/data.yaml). Local paths were removed from checkpoint metadata. All tensor files are unchanged. Run python verify_release.py from the repository root to check both files.
